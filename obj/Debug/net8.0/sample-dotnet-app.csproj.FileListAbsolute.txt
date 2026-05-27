@@ -1,0 +1,14 @@
+/home/test/Documents/sample-dotnet-app/bin/Debug/net8.0/sample-dotnet-app
+/home/test/Documents/sample-dotnet-app/bin/Debug/net8.0/sample-dotnet-app.deps.json
+/home/test/Documents/sample-dotnet-app/bin/Debug/net8.0/sample-dotnet-app.runtimeconfig.json
+/home/test/Documents/sample-dotnet-app/bin/Debug/net8.0/sample-dotnet-app.dll
+/home/test/Documents/sample-dotnet-app/bin/Debug/net8.0/sample-dotnet-app.pdb
+/home/test/Documents/sample-dotnet-app/obj/Debug/net8.0/sample-dotnet-app.GeneratedMSBuildEditorConfig.editorconfig
+/home/test/Documents/sample-dotnet-app/obj/Debug/net8.0/sample-dotnet-app.AssemblyInfoInputs.cache
+/home/test/Documents/sample-dotnet-app/obj/Debug/net8.0/sample-dotnet-app.AssemblyInfo.cs
+/home/test/Documents/sample-dotnet-app/obj/Debug/net8.0/sample-dotnet-app.csproj.CoreCompileInputs.cache
+/home/test/Documents/sample-dotnet-app/obj/Debug/net8.0/sample-dotnet-app.dll
+/home/test/Documents/sample-dotnet-app/obj/Debug/net8.0/refint/sample-dotnet-app.dll
+/home/test/Documents/sample-dotnet-app/obj/Debug/net8.0/sample-dotnet-app.pdb
+/home/test/Documents/sample-dotnet-app/obj/Debug/net8.0/sample-dotnet-app.genruntimeconfig.cache
+/home/test/Documents/sample-dotnet-app/obj/Debug/net8.0/ref/sample-dotnet-app.dll
